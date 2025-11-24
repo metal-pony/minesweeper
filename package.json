@@ -4,7 +4,6 @@
   "description": "Minesweeper implementation in React",
   "type": "module",
   "private": "true",
-  "main": "index.js",
   "scripts": {
     "clean": "rimraf dist",
     "test": "jest --passWithNoTests",
