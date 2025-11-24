@@ -5,6 +5,7 @@ node_modules/
 # Build files
 build/
 dist/
+docs/
 # Log + random output files
 log/
 out/
