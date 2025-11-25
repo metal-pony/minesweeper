@@ -3,8 +3,8 @@ import React, {
   useContext,
   useReducer
 } from 'react';
-import { randomCombo } from '@metal-pony/counting-js';
 import { range } from '../../util/arrays';
+import { randomCombo } from '../../util/perms';
 
 export const GAME_IN_PROGRESS = 0;
 export const GAME_WON = 1;
